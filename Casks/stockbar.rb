@@ -1,6 +1,6 @@
 cask "stockbar" do
-  version "1.4.2"
-  sha256 "d3e6d2fc388633766d4ade31ffea57ad6464654862d9bd4fabb0c9205d3ce2c7"
+  version "1.4.4"
+  sha256 "6fdd58910633f412d282aee442efa3f6978fcbcf82b9981572efe6103ac8de16"
 
   url "https://github.com/VGEAREN/Stockbar/releases/download/v#{version}/Stockbar-v#{version}.dmg"
   name "Stockbar"
