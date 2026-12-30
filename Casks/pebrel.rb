@@ -1,9 +1,9 @@
 cask "pebrel" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.7.0"
-  sha256 arm:   "75190ab1dc579d51c291d3a94c86f60b271c907220843a7845cc4a0f0ccdfcfa",
-         intel: "d71b1379450ce3e6efccb0193590fc166fdeadd3850020462c5ef41ec21eee43"
+  version "2.7.2"
+  sha256 arm:   "e87ef639407aa9275e4a72263a8641ce663dc0cd6edf5c401d121e34b6b74940",
+         intel: "42e5642ac5293d961f8af7bfd6ff3bfda84227185e95d81b048ee9cc3398062d"
 
   url "https://github.com/Kuddev/pebrel/releases/download/v#{version}/Pebrel-v#{version}-macos-#{arch}-preview.dmg"
   name "Pebrel"
